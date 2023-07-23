@@ -112,7 +112,3 @@ The script will mux different (specified) attachments for each episode. Can be u
     - `attachment-name` can be left as-is.
 
     - Replace the episode number in the folder name with `EPNUM`.
-
-## License
-
-Code licensed under GNU General Public License v3.0.
